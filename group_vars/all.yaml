@@ -1,0 +1,11 @@
+ansible_user: ec2-user
+ansible_password: DevOps321
+MONGODB_HOST: mongodb.viniashri.shop
+REDIS_HOST: redis.viniashri.shop
+MYSQL_HOST: mysql.viniashri.shop 
+RABBITMQ_HOST: rabbitmq.viniashri.shop 
+CATALOGUE_HOST: catalogue.viniashri.shop
+USER_HOST: user.viniashri.shop
+CART_HOST: cart.viniashri.shop
+SHIPPING_HOST: shipping.viniashri.shop
+PAYMENT_HOST: payment.viniashri.shop
